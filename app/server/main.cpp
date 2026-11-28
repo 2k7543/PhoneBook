@@ -3,7 +3,7 @@
 #include "EmailSender.h"
 #include "utils/Validator.h"
 
-#include <httplib.h>
+#include "third_party/httplib.h"
 #include <nlohmann/json.hpp>
 #include <openssl/rand.h>
 
